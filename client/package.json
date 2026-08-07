@@ -1,0 +1,1 @@
+{ "name": "loyalty-mesh-cli", "version": "1.0.0", "type": "module", "private": true, "dependencies": { "@solana/web3.js": "^1.95.0" } }
